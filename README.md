@@ -29,7 +29,7 @@ To demonstrate the ability of text-to-Video generation tools to reproduce an exi
 7.	Compare the Generated Video with the Original:
 ○	Assess how closely the generated Video matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
 
-Tools/LLMs for Video Generation:
+## Tools/LLMs for Video Generation:
 
 - Google flow
 - DALL·E
@@ -45,7 +45,7 @@ A beautiful ocean with waves moving towards the beach.
 Create a realistic cinematic video of a beautiful ocean during golden sunset. Large blue waves gently roll towards a golden sandy beach and create white foam as they touch the shore. Golden sunlight reflects on the moving water. The camera slowly moves along the coastline, capturing the waves, reflections, and peaceful atmosphere. Use natural colors, realistic water textures, smooth motion, and high-quality cinematic visuals.
 
 ### Generated Video
-<img width="540" height="430" alt="image" src="https://github.com/user-attachments/assets/bbf1b86b-f5f5-4353-9c14-26b8286fd159" />
+<img width="640" height="430" alt="image" src="https://github.com/user-attachments/assets/bbf1b86b-f5f5-4353-9c14-26b8286fd159" />
 
 
 ### Comparison Report 
@@ -71,7 +71,7 @@ Create a realistic cinematic video of a magnificent waterfall flowing through a 
 
 ### Generated Video
 
-<img width="540" height="430" alt="image" src="https://github.com/user-attachments/assets/a5df305b-4458-4623-9006-5f88be0c1007" />
+<img width="640" height="430" alt="image" src="https://github.com/user-attachments/assets/a5df305b-4458-4623-9006-5f88be0c1007" />
 
 
 ### Comparison Report 
