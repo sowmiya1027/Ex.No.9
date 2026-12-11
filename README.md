@@ -1,7 +1,7 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
-
-# Date:
-# Reg. No.:
+## Date: 11/12/2026
+## Name: Sowmiya R
+# Reg No: 212225040420
 
 # Aim:
 To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
@@ -45,9 +45,7 @@ A beautiful ocean with waves moving towards the beach.
 Create a realistic cinematic video of a beautiful ocean during golden sunset. Large blue waves gently roll towards a golden sandy beach and create white foam as they touch the shore. Golden sunlight reflects on the moving water. The camera slowly moves along the coastline, capturing the waves, reflections, and peaceful atmosphere. Use natural colors, realistic water textures, smooth motion, and high-quality cinematic visuals.
 
 ### Generated Video
-<img width="340" height="205" alt="image" src="https://github.com/user-attachments/assets/bbf1b86b-f5f5-4353-9c14-26b8286fd159" />
-
-<img width="480" height="270" alt="Ocean_waves_crashing_on_beach_151e51da" src="https://github.com/user-attachments/assets/180566e7-81ba-45db-8299-5e05f96b2821" />
+<img width="540" height="430" alt="image" src="https://github.com/user-attachments/assets/bbf1b86b-f5f5-4353-9c14-26b8286fd159" />
 
 
 ### Comparison Report 
@@ -73,9 +71,8 @@ Create a realistic cinematic video of a magnificent waterfall flowing through a 
 
 ### Generated Video
 
-<img width="332" height="232" alt="image" src="https://github.com/user-attachments/assets/a5df305b-4458-4623-9006-5f88be0c1007" />
+<img width="540" height="430" alt="image" src="https://github.com/user-attachments/assets/a5df305b-4458-4623-9006-5f88be0c1007" />
 
-<img width="480" height="270" alt="Water_flowing_through_forest_5de79fdf" src="https://github.com/user-attachments/assets/a2c6570a-42a7-47a0-a09e-d00c3eb6e1f9" />
 
 ### Comparison Report 
 
